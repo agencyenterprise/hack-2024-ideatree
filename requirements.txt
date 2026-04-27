@@ -1,6 +1,6 @@
 streamlit
 langchain==0.1.7
-langchain-community==0.0.20
+langchain-community==0.3.27
 nltk
 openai
 numpy
